@@ -6,11 +6,11 @@
 # current as a matched pair (the stress-ng build shipped by a given Alpine 3.x
 # release), and the published tags encode both, e.g. `0.21.02-alpine3.24`. A bare
 # `docker build` uses the pins below; override either with --build-arg.
-ARG ALPINE_VERSION=3.24
+ARG ALPINE_VERSION=3.25
 FROM alpine:${ALPINE_VERSION}
 ARG ALPINE_VERSION
 
-ARG STRESS_NG_VERSION=0.21.02-r0
+ARG STRESS_NG_VERSION=0.22.02-r0
 RUN apk add --no-cache "stress-ng=${STRESS_NG_VERSION}"
 
 LABEL org.opencontainers.image.title="stress" \
